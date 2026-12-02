@@ -233,10 +233,10 @@ DOMAIN-SUFFIX,lumalabs.ai,PROXY
 DOMAIN-SUFFIX,manus.im,PROXY
 DOMAIN-SUFFIX,manuscdn.com,PROXY
 DOMAIN,ai.developer.meta.com,PROXY
-DOMAIN,ai.meta.com,PROXY
-DOMAIN,aidemos.meta.com,PROXY
 DOMAIN,developer.meta.com,PROXY
 DOMAIN,llama.developer.meta.com,PROXY
+DOMAIN-SUFFIX,ai.meta.com,PROXY
+DOMAIN-SUFFIX,aidemos.meta.com,PROXY
 DOMAIN-SUFFIX,atmeta.com,PROXY
 DOMAIN-SUFFIX,llama.com,PROXY
 DOMAIN-SUFFIX,llamameta.net,PROXY
@@ -244,6 +244,7 @@ DOMAIN-SUFFIX,meta.ai,PROXY
 DOMAIN-SUFFIX,metaaiusercontent.com,PROXY
 DOMAIN-SUFFIX,metaaivm.com,PROXY
 DOMAIN-SUFFIX,muse.ai,PROXY
+DOMAIN-SUFFIX,vibes.ai,PROXY
 DOMAIN-SUFFIX,midjourney.com,PROXY
 DOMAIN-SUFFIX,mistral.ai,PROXY
 DOMAIN-SUFFIX,novita.ai,PROXY
