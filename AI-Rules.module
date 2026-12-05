@@ -278,6 +278,8 @@ DOMAIN-SUFFIX,host.livekit.cloud,PROXY
 DOMAIN-SUFFIX,oaistatsig.com,PROXY
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net,PROXY
 DOMAIN-SUFFIX,openai.org,PROXY
+DOMAIN-SUFFIX,openaimerge.com,PROXY
+DOMAIN-SUFFIX,searchgpt.com,PROXY
 DOMAIN-SUFFIX,turn.livekit.cloud,PROXY
 DOMAIN-SUFFIX,openart.ai,PROXY
 DOMAIN-SUFFIX,openclaw.ai,PROXY
