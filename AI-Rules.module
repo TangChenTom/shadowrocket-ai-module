@@ -168,10 +168,15 @@ DOMAIN-SUFFIX,generativeai.google,PROXY
 DOMAIN-SUFFIX,generativelanguage.googleapis.com,PROXY
 DOMAIN-SUFFIX,notebooklm.google,PROXY
 DOMAIN-SUFFIX,notebooklm.google.com,PROXY
+DOMAIN,aicode.clients.google.com,PROXY
+DOMAIN,aicode.clients6.google.com,PROXY
+DOMAIN,alkalicore-pa.clients.google.com,PROXY
 DOMAIN,alkalicore-pa.clients6.google.com,PROXY
+DOMAIN,alkalimakersuite-pa.clients.google.com,PROXY
 DOMAIN,alkalimakersuite-pa.clients6.google.com,PROXY
 DOMAIN,antigravity-pa.googleapis.com,PROXY
 DOMAIN,antigravity.googleapis.com,PROXY
+DOMAIN,antigravity.static.usercontent.goog,PROXY
 DOMAIN,appsgenaiserver-pa.clients.google.com,PROXY
 DOMAIN,appsgenaiserver-pa.clients6.google.com,PROXY
 DOMAIN,appsgenaiserver-pa.googleapis.com,PROXY
@@ -182,6 +187,7 @@ DOMAIN,geminiweb-pa.clients.google.com,PROXY
 DOMAIN,geminiweb-pa.clients6.google.com,PROXY
 DOMAIN,notebooklm-pa.googleapis.com,PROXY
 DOMAIN,notebooklm.googleapis.com,PROXY
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com,PROXY
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com,PROXY
 DOMAIN-SUFFIX,aicode.googleapis.com,PROXY
 DOMAIN-SUFFIX,aida.googleapis.com,PROXY
