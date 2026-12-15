@@ -195,6 +195,7 @@ DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,antigravity-unleash.goog,PROXY
 DOMAIN-SUFFIX,flow.google,PROXY
 DOMAIN-SUFFIX,flow.google.com,PROXY
+DOMAIN-SUFFIX,g.ai,PROXY
 DOMAIN-SUFFIX,geller-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,gemini.gstatic.com,PROXY
 DOMAIN-SUFFIX,gemma.ai,PROXY
