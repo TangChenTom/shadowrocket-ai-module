@@ -2,7 +2,6 @@
 #!desc=VPSDance AI 分流规则（自动同步）
 #!author=Auto-generated
 #!homepage=https://github.com/VPSDance/ai-proxy-rules
-
 [Rule]
 DOMAIN-SUFFIX,302.ai,PROXY
 DOMAIN-SUFFIX,agentclientprotocol.com,PROXY
