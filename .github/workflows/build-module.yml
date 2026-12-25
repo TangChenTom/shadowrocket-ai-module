@@ -1,10 +1,8 @@
 name: Build AI Module
-
 on:
   schedule:
     - cron: '37 23 * * *'   # UTC 23:37 = 北京时间 07:37
   workflow_dispatch:
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -17,9 +15,33 @@ jobs:
         run: |
           python3 << 'PY'
           import urllib.request
+          import time
+          import sys
 
-          url = "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list"
-          content = urllib.request.urlopen(url).read().decode("utf-8")
+          urls = [
+              "https://cdn.jsdelivr.net/gh/VPSDance/ai-proxy-rules@main/rules/shadowrocket/global.list",
+              "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/global.list",
+          ]
+
+          content = None
+          for url in urls:
+              for attempt in range(5):
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent": "GitHub-Actions"})
+                      with urllib.request.urlopen(req, timeout=30) as resp:
+                          content = resp.read().decode("utf-8")
+                      print(f"Successfully fetched from {url}")
+                      break
+                  except Exception as e:
+                      print(f"Attempt {attempt+1} failed for {url}: {e}", file=sys.stderr)
+                      if attempt < 4:
+                          time.sleep(2 ** attempt)
+              if content:
+                  break
+
+          if not content:
+              print("All sources failed", file=sys.stderr)
+              sys.exit(1)
 
           rules = []
           for line in content.splitlines():
@@ -27,20 +49,17 @@ jobs:
               if not line or line.startswith("#") or line.startswith("PROCESS-NAME,"):
                   continue
               if ",PROXY" not in line and ",DIRECT" not in line and ",REJECT" not in line:
-                  if "no-resolve" in line:
-                      line += ",PROXY"
-                  else:
-                      line += ",PROXY"
+                  line += ",PROXY"
               rules.append(line)
 
           header = """#!name=AI Rules
           #!desc=VPSDance AI 分流规则（自动同步）
           #!author=Auto-generated
           #!homepage=https://github.com/VPSDance/ai-proxy-rules
-
           [Rule]
           """
-          open("AI-Rules.module", "w").write(header + "\n".join(rules) + "\n")
+          with open("AI-Rules.module", "w") as f:
+              f.write(header + "\n".join(rules) + "\n")
           print(f"Generated {len(rules)} rules")
           PY
 
@@ -55,8 +74,10 @@ jobs:
             echo "changed=false" >> $GITHUB_OUTPUT
             echo "No changes"
           else
-            # 精确获取 global.list 的最新 commit message
-            VPS_MSG=$(curl -s "https://api.github.com/repos/VPSDance/ai-proxy-rules/commits?path=rules/shadowrocket/global.list&per_page=1" | python3 -c "import sys,json; print(json.load(sys.stdin)[0]['commit']['message'].split('\n')[0])" 2>/dev/null || echo "")
+            # 精确获取 global.list 的最新 commit message（带 token 避免限流）
+            VPS_MSG=$(curl -s -H "Authorization: Bearer ${{ github.token }}" \
+              "https://api.github.com/repos/VPSDance/ai-proxy-rules/commits?path=rules/shadowrocket/global.list&per_page=1" \
+              | python3 -c "import sys,json; print(json.load(sys.stdin)[0]['commit']['message'].split('\n')[0])" 2>/dev/null || echo "")
             
             # 如果获取失败，用自己计算的
             if [ -z "$VPS_MSG" ] || [ "$VPS_MSG" = "null" ]; then
