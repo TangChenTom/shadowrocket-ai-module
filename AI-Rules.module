@@ -492,6 +492,9 @@ DOMAIN-SUFFIX,youmind.ai,PROXY
 DOMAIN-SUFFIX,youmind.com,PROXY
 DOMAIN-SUFFIX,youmind.site,PROXY
 DOMAIN-SUFFIX,zed.dev,PROXY
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com,PROXY
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com,PROXY
+DOMAIN-SUFFIX,ai.dev,PROXY
 DOMAIN-SUFFIX,dreamgen.com,PROXY
 DOMAIN-SUFFIX,mozilla.ai,PROXY
 DOMAIN-SUFFIX,spicywriter.com,PROXY
