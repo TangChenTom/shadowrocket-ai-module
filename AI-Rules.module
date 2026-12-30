@@ -198,6 +198,9 @@ DOMAIN-SUFFIX,flova.ai,PROXY
 DOMAIN-SUFFIX,gamma.app,PROXY
 DOMAIN-SUFFIX,genspark.ai,PROXY
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com,PROXY
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app,PROXY
+DOMAIN,jetski-webchannel.googleapis.com,PROXY
+DOMAIN,lh3.googleusercontent.com,PROXY
 DOMAIN-SUFFIX,ai.google.dev,PROXY
 DOMAIN-SUFFIX,ai.studio,PROXY
 DOMAIN-SUFFIX,aistudio.google.com,PROXY
@@ -250,6 +253,7 @@ DOMAIN-SUFFIX,flow.google.com,PROXY
 DOMAIN-SUFFIX,g.ai,PROXY
 DOMAIN-SUFFIX,gemini.gstatic.com,PROXY
 DOMAIN-SUFFIX,gemma.ai,PROXY
+DOMAIN-SUFFIX,google.ai,PROXY
 DOMAIN-SUFFIX,jules.google,PROXY
 DOMAIN-SUFFIX,jules.google.com,PROXY
 DOMAIN-SUFFIX,labs.google,PROXY
